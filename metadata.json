@@ -1,0 +1,6 @@
+{
+  "name": "MOBI",
+  "description": "Minimalist black & white landing page for MOBI Anime Streaming App with auto-fetching GitHub releases and direct downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
