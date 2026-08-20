@@ -318,9 +318,9 @@ export function DownloadCenter({
             {/* Expandable Checksum info */}
             {showChecksums && (
               <div className="p-4 rounded-xl bg-neutral-950 border border-white/10 font-mono text-xs space-y-2">
-                <div className="text-neutral-400 text-[11px]"># Cryptographic SHA-256 Hash</div>
-                <div className="p-2.5 rounded bg-black border border-white/5 text-[11px] text-white break-all">
-                  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+                <div className="text-neutral-400 text-[11px]"># Cryptographic SHA-256 Hash (MOBI-v1.0.0-3.apk)</div>
+                <div className="p-2.5 rounded bg-black border border-white/5 text-[11px] text-emerald-400 font-bold break-all">
+                  9760d44effdf5757e5d1cf9f2c7007e0a8ff49b493a23fac0b0b3db55a40bf29
                 </div>
               </div>
             )}

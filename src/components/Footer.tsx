@@ -40,13 +40,21 @@ export function Footer({ currentRepo, release }: FooterProps) {
           {/* Quick Links & Back to Top */}
           <div className="flex flex-wrap items-center gap-6 text-neutral-400">
             <a 
-              href={`https://github.com/${currentRepo}`} 
+              href="https://github.com/beorgsh" 
               target="_blank" 
               rel="noreferrer"
               className="hover:text-white transition-colors flex items-center gap-1.5"
             >
               <Github className="w-4 h-4" />
-              <span>GitHub</span>
+              <span>@beorgsh</span>
+            </a>
+            <a 
+              href={`https://github.com/${currentRepo}`} 
+              target="_blank" 
+              rel="noreferrer"
+              className="hover:text-white transition-colors"
+            >
+              Repository
             </a>
             <a 
               href={`https://github.com/${currentRepo}/releases`} 
@@ -94,8 +102,16 @@ export function Footer({ currentRepo, release }: FooterProps) {
           <div>
             © {new Date().getFullYear()} MOBI PROJECT. ALL RIGHTS RESERVED.
           </div>
-          <div className="flex items-center gap-1">
-            <span>Designed with precision in Monochrome.</span>
+          <div className="flex items-center gap-1.5">
+            <span>Crafted by</span>
+            <a 
+              href="https://github.com/beorgsh" 
+              target="_blank" 
+              rel="noreferrer"
+              className="text-neutral-400 hover:text-white underline underline-offset-2 transition-colors font-bold"
+            >
+              @beorgsh
+            </a>
           </div>
         </div>
 

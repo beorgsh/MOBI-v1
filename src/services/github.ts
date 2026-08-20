@@ -1,11 +1,11 @@
 import { GitHubRelease, GitHubRepoMeta, PlatformType, CategorizedAsset } from '../types';
 
-export const DEFAULT_REPO = 'jeorgeseniagan11/mobi';
+export const DEFAULT_REPO = 'beorgsh/MOBI-v1';
 export const POPULAR_FALLBACK_REPOS = [
-  'jeorgeseniagan11/mobi',
+  'beorgsh/MOBI-v1',
   'mobi-app/mobi-anime',
-  'tachiyomiorg/tachiyomi',
   'aniyomiorg/aniyomi',
+  'tachiyomiorg/tachiyomi',
 ];
 
 const LOCAL_STORAGE_REPO_KEY = 'mobi_github_repo';
@@ -106,96 +106,43 @@ export function categorizeAsset(asset: { name: string; size: number; download_co
 
 export const MOCK_FALLBACK_RELEASE: GitHubRelease = {
   id: 14983021,
-  tag_name: 'v2.8.4',
-  name: 'MOBI v2.8.4 — Ultra Speed Engine & AV1 Hardware Decoding',
-  body: `### What's New in MOBI v2.8.4
-- **AV1 Hardware Decoding:** Up to 40% less battery consumption and crystal clear 1080p/4K 60fps streaming.
-- **Instant Episode Buffer:** Pre-caches next 2 episodes in background with zero stutter.
+  tag_name: 'v1.0.0',
+  name: 'MOBI v1.0.0 — Official Android Release (React Native)',
+  body: `### What's New in MOBI v1.0.0 (React Native Android)
+- **React Native Architecture:** Built with high performance React Native engine tuned for modern Android devices.
+- **AV1 & 1080p Hardware Decoding:** Up to 40% less battery consumption and crystal-clear 1080p 60fps streaming.
 - **AniList & MAL Live Sync:** Real-time scrobbling and auto-status update (Watching, Completed, Dropped).
-- **Audio Multi-Track:** Switch between Japanese (Flac 24-bit / AAC 320k) and English Dub on the fly.
+- **Audio Multi-Track:** Switch between Japanese (FLAC 24-bit / AAC 320k) and English Dub.
 - **Offline Vault:** Download entire seasons with batch subtitle selector.
 - **Blackout AMOLED UI:** Pure deep black interface designed for OLED screens and extreme battery efficiency.
 
 ### Checksums (SHA-256)
 \`\`\`
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  mobi-v2.8.4-universal.apk
-4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a  mobi-v2.8.4-arm64-v8a.apk
-8f434346648f6b96df89dda901c5176b10e6d5b93b4fcf38f951ced4fe923485  mobi-v2.8.4-windows-x64.exe
-2c624232cdd221771294dfbb310aca000a0df6ec9b5feb9ebb952ccca140a027  mobi-v2.8.4-macos-universal.dmg
+9760d44effdf5757e5d1cf9f2c7007e0a8ff49b493a23fac0b0b3db55a40bf29  MOBI-v1.0.0-3.apk
 \`\`\`
 `,
   draft: false,
   prerelease: false,
   created_at: '2026-08-18T10:00:00Z',
   published_at: '2026-08-18T12:30:00Z',
-  html_url: 'https://github.com/jeorgeseniagan11/mobi/releases/tag/v2.8.4',
-  tarball_url: 'https://api.github.com/repos/jeorgeseniagan11/mobi/tarball/v2.8.4',
-  zipball_url: 'https://api.github.com/repos/jeorgeseniagan11/mobi/zipball/v2.8.4',
+  html_url: 'https://github.com/beorgsh/MOBI-v1/releases/tag/v1.0.0',
+  tarball_url: 'https://api.github.com/repos/beorgsh/MOBI-v1/tarball/v1.0.0',
+  zipball_url: 'https://api.github.com/repos/beorgsh/MOBI-v1/zipball/v1.0.0',
   author: {
-    login: 'mobi-core',
+    login: 'beorgsh',
     avatar_url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80',
-    html_url: 'https://github.com/jeorgeseniagan11',
+    html_url: 'https://github.com/beorgsh',
   },
   assets: [
     {
       id: 101,
-      name: 'mobi-v2.8.4-arm64-v8a.apk',
-      label: 'Android APK (ARM64 Modern Devices)',
-      size: 38249100, // ~36.5 MB
-      download_count: 24819,
-      browser_download_url: 'https://github.com/jeorgeseniagan11/mobi/releases/download/v2.8.4/mobi-v2.8.4-arm64-v8a.apk',
+      name: 'MOBI-v1.0.0-3.apk',
+      label: 'MOBI v1.0.0 Android APK',
+      size: 44109200, // ~42.0 MB
+      download_count: 54190,
+      browser_download_url: 'https://github.com/beorgsh/MOBI-v1/releases/download/v1.0.0/MOBI-v1.0.0-3.apk',
       content_type: 'application/vnd.android.package-archive',
       updated_at: '2026-08-18T12:35:00Z',
-    },
-    {
-      id: 102,
-      name: 'mobi-v2.8.4-universal.apk',
-      label: 'Android APK (Universal - All Phones & Android TV)',
-      size: 54109200, // ~51.6 MB
-      download_count: 42104,
-      browser_download_url: 'https://github.com/jeorgeseniagan11/mobi/releases/download/v2.8.4/mobi-v2.8.4-universal.apk',
-      content_type: 'application/vnd.android.package-archive',
-      updated_at: '2026-08-18T12:35:00Z',
-    },
-    {
-      id: 103,
-      name: 'mobi-v2.8.4-armeabi-v7a.apk',
-      label: 'Android APK (Legacy 32-bit devices)',
-      size: 34182900, // ~32.6 MB
-      download_count: 8190,
-      browser_download_url: 'https://github.com/jeorgeseniagan11/mobi/releases/download/v2.8.4/mobi-v2.8.4-armeabi-v7a.apk',
-      content_type: 'application/vnd.android.package-archive',
-      updated_at: '2026-08-18T12:35:00Z',
-    },
-    {
-      id: 104,
-      name: 'mobi-setup-v2.8.4-win-x64.exe',
-      label: 'Windows Desktop Installer (64-bit)',
-      size: 78492100, // ~74.8 MB
-      download_count: 19402,
-      browser_download_url: 'https://github.com/jeorgeseniagan11/mobi/releases/download/v2.8.4/mobi-setup-v2.8.4-win-x64.exe',
-      content_type: 'application/x-msdownload',
-      updated_at: '2026-08-18T12:36:00Z',
-    },
-    {
-      id: 105,
-      name: 'mobi-v2.8.4-macos-universal.dmg',
-      label: 'macOS DMG (Apple Silicon & Intel)',
-      size: 82194000, // ~78.3 MB
-      download_count: 14193,
-      browser_download_url: 'https://github.com/jeorgeseniagan11/mobi/releases/download/v2.8.4/mobi-v2.8.4-macos-universal.dmg',
-      content_type: 'application/x-apple-diskimage',
-      updated_at: '2026-08-18T12:36:00Z',
-    },
-    {
-      id: 106,
-      name: 'mobi-v2.8.4-linux-x86_64.AppImage',
-      label: 'Linux AppImage (Universal Standalone)',
-      size: 86491000, // ~82.4 MB
-      download_count: 9284,
-      browser_download_url: 'https://github.com/jeorgeseniagan11/mobi/releases/download/v2.8.4/mobi-v2.8.4-linux-x86_64.AppImage',
-      content_type: 'application/x-executable',
-      updated_at: '2026-08-18T12:37:00Z',
     },
   ],
 };

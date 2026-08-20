@@ -90,7 +90,7 @@ export function RepoConfigModal({
                   setInputValue(e.target.value);
                   setError(null);
                 }}
-                placeholder="e.g. jeorgeseniagan11/mobi"
+                placeholder="e.g. beorgsh/MOBI-v1"
                 className="w-full px-4 py-3 bg-black border border-white/20 rounded-xl font-mono text-sm text-white placeholder:text-neutral-600 focus:outline-none focus:border-white transition-colors"
                 autoFocus
               />
